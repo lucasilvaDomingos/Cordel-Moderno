@@ -33,6 +33,9 @@ a{
     font-style: bold;
     text-align: center;
 }
+a:hover{
+    text-decoration: underline;
+}
 article p{
     font-family: 'Sriracha',sans-serif;
     font-size: 2em;
@@ -40,7 +43,7 @@ article p{
     padding-left: 1em;
     margin-top: 2em;
     margin-bottom: 3em;
-    font-size: 3vw;
+    font-size: 3.5vw;
 }
 div{
     background-color: #808080;
